@@ -1,6 +1,6 @@
 Analista de segurança da informação, atuando em Red Team/Pentester 
 
-Bacharel em Ciência da Computação pelo IFSULDEMINAS - Campus Muzambinho. 👩‍💻 
+Bacharel em Ciência da Computação 👩‍💻 
 
 Aqui encontrará meus projetos que desenvolvi ao longo da minha jornada acadêmica e projetos pessoais.
 
